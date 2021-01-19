@@ -1,3 +1,4 @@
+```
 $ ssh-keygen -t rsa
 Generating public/private rsa key pair.
 Enter file in which to save the key (/data/data/com.termux/files/home/.ssh/id_rsa):
@@ -189,3 +190,4 @@ Installing collected packages: pip
     Found existing installation: pip 20.2.3
     Uninstalling pip-20.2.3:
       Successfully uninstalled pip-20.2.3
+```
